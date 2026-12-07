@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "My Python DevOps Application is Running!"
+    return "Git Diff Command Demonstration!"
 
 @app.route("/health")
 def health():
